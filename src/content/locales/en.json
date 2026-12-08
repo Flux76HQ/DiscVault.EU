@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Download on the App Store",
     "selfHost": "Self-host DiscVault",
-    "android": "Request Android beta access",
+    "android": "Get it on Google Play",
     "testflight": "Join the TestFlight beta",
     "installGuide": "Read the install guide",
     "migrationGuide": "Read the migration guide",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Your film shelf, catalogued.",
     "lead": "DiscVault keeps track of every film you own on 4K, Blu-ray and DVD. Scan a barcode and the title, edition and cover fill themselves in.",
-    "note": "For iPhone and iPad, or self-hosted on your own server. Android is in beta.",
+    "note": "For iPhone, iPad and Android, or self-hosted on your own server.",
     "mediaAlt": "The DiscVault library: a wall of film covers, each with a 4K, Blu-ray, DVD or box-set badge."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "In beta. Request access on Discord; approved testers install through Google Play."
+      "body": "Available on Google Play for Android phones and tablets."
     },
     "roadmap": "The apps work on their own today. Connecting them to a self-hosted DiscVault is planned for a later stage."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android beta",
+      "Android",
       "Any browser"
     ],
     "caption": "Where DiscVault runs today."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Is there an Android app?",
         "answer": [
-          "It is in beta. Request access on Discord; approved testers install it through Google Play."
+          "Yes. DiscVault is available on Google Play for Android phones and tablets."
         ]
       },
       "legacy": {

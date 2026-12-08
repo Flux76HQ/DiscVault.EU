@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Завантажити з App Store",
     "selfHost": "Розгорнути DiscVault у себе",
-    "android": "Подати заявку на доступ до бета-версії Android",
+    "android": "Завантажити в Google Play",
     "testflight": "Долучитися до бети в TestFlight",
     "installGuide": "Читати посібник зі встановлення",
     "migrationGuide": "Читати посібник із міграції",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Твоя кінополиця в каталозі.",
     "lead": "DiscVault веде облік кожного фільму, який ти маєш на 4K, Blu-ray і DVD. Скануй штрихкод — назва, видання й обкладинка заповняться самі.",
-    "note": "Для iPhone та iPad або на власному сервері. Android — у беті.",
+    "note": "Для iPhone, iPad та Android або на власному сервері.",
     "mediaAlt": "Бібліотека DiscVault: стіна обкладинок фільмів, кожна з позначкою 4K, Blu-ray, DVD або бокс-сета."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "У беті. Подай заявку через Discord; схвалені тестувальники встановлюють через Google Play."
+      "body": "Доступно в Google Play для телефонів і планшетів Android."
     },
     "roadmap": "Зараз застосунки працюють автономно. Підключення до самостійно розгорнутого DiscVault заплановано на пізніший етап."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Бета для Android",
+      "Android",
       "Будь-який браузер"
     ],
     "caption": "Де DiscVault працює сьогодні."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Чи є застосунок для Android?",
         "answer": [
-          "Він у беті. Подай заявку через Discord; схвалені тестувальники встановлюють його через Google Play."
+          "Так. DiscVault доступний у Google Play для телефонів і планшетів Android."
         ]
       },
       "legacy": {

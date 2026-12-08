@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "App Store’dan indirin",
     "selfHost": "DiscVault’u kendi sunucuna kur",
-    "android": "Android beta erişimi iste",
+    "android": "Google Play’den indir",
     "testflight": "TestFlight betasına katıl",
     "installGuide": "Kurulum kılavuzunu oku",
     "migrationGuide": "Geçiş kılavuzunu oku",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Film rafın, kataloglandı.",
     "lead": "DiscVault, 4K, Blu-ray ve DVD’de sahip olduğun her filmin kaydını tutar. Barkodu tara; başlık, sürüm ve kapak kendiliğinden dolsun.",
-    "note": "iPhone ve iPad için ya da kendi sunucunda. Android betada.",
+    "note": "iPhone, iPad ve Android için ya da kendi sunucunda.",
     "mediaAlt": "DiscVault kitaplığı: her biri 4K, Blu-ray, DVD ya da kutu seti rozeti taşıyan film kapaklarından bir duvar."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "Betada. Discord üzerinden erişim iste; onaylanan test kullanıcıları Google Play üzerinden yükler."
+      "body": "Android telefonlar ve tabletler için Google Play’de."
     },
     "roadmap": "Uygulamalar şu anda bağımsız çalışır. Kendi sunucunda barındırılan bir DiscVault kurulumuna bağlanmaları ileriki bir aşama için planlanıyor."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android betası",
+      "Android",
       "Herhangi bir tarayıcı"
     ],
     "caption": "DiscVault’un bugün çalıştığı yerler."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Android uygulaması var mı?",
         "answer": [
-          "Betada. Discord üzerinden erişim iste; onaylanan test kullanıcıları onu Google Play üzerinden yükler."
+          "Evet. DiscVault, Android telefonlar ve tabletler için Google Play’de."
         ]
       },
       "legacy": {

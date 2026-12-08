@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Λήψη από το App Store",
     "selfHost": "Αυτοφιλοξένηση του DiscVault",
-    "android": "Αίτημα πρόσβασης στην beta για Android",
+    "android": "Λήψη στο Google Play",
     "testflight": "Συμμετοχή στην beta του TestFlight",
     "installGuide": "Διάβασε τον οδηγό εγκατάστασης",
     "migrationGuide": "Διάβασε τον οδηγό μετάβασης",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Το ράφι σου, σε κατάλογο.",
     "lead": "Το DiscVault παρακολουθεί κάθε ταινία που έχεις σε 4K, Blu-ray και DVD. Σάρωσε ένα barcode και ο τίτλος, η έκδοση και το εξώφυλλο συμπληρώνονται μόνα τους.",
-    "note": "Για iPhone και iPad, ή self-hosted στον δικό σου διακομιστή. Το Android είναι σε beta.",
+    "note": "Για iPhone, iPad και Android, ή self-hosted στον δικό σου διακομιστή.",
     "mediaAlt": "Η βιβλιοθήκη του DiscVault: ένας τοίχος από εξώφυλλα ταινιών, το καθένα με σήμα 4K, Blu-ray, DVD ή box set."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "Σε beta. Ζήτησε πρόσβαση μέσω Discord· οι εγκεκριμένοι δοκιμαστές εγκαθιστούν μέσω Google Play."
+      "body": "Διαθέσιμο στο Google Play για τηλέφωνα και tablet Android."
     },
     "roadmap": "Οι εφαρμογές λειτουργούν σήμερα αυτόνομα. Η σύνδεσή τους με μια αυτοφιλοξενούμενη εγκατάσταση DiscVault έχει προγραμματιστεί για αργότερα."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Beta για Android",
+      "Android",
       "Οποιοσδήποτε browser"
     ],
     "caption": "Πού τρέχει το DiscVault σήμερα."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Υπάρχει εφαρμογή για Android;",
         "answer": [
-          "Είναι σε beta. Ζήτησε πρόσβαση μέσω Discord· οι εγκεκριμένοι δοκιμαστές την εγκαθιστούν μέσω Google Play."
+          "Ναι. Το DiscVault διατίθεται στο Google Play για τηλέφωνα και tablet Android."
         ]
       },
       "legacy": {

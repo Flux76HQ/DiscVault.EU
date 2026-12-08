@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Hämta i App Store",
     "selfHost": "Kör DiscVault på egen server",
-    "android": "Begär åtkomst till Android-betan",
+    "android": "Hämta på Google Play",
     "testflight": "Gå med i TestFlight-betan",
     "installGuide": "Läs installationsguiden",
     "migrationGuide": "Läs migreringsguiden",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Din filmhylla, katalogiserad.",
     "lead": "DiscVault håller reda på varje film du äger på 4K, Blu-ray och DVD. Skanna en streckkod så fylls titel, utgåva och omslag i av sig själva.",
-    "note": "För iPhone och iPad, eller på din egen server. Android är i beta.",
+    "note": "För iPhone, iPad och Android, eller på din egen server.",
     "mediaAlt": "DiscVault-biblioteket: en vägg av filmomslag, vart och ett med ett märke för 4K, Blu-ray, DVD eller box."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "I beta. Begär åtkomst via Discord. Godkända testare installerar via Google Play."
+      "body": "Finns på Google Play för Android-telefoner och surfplattor."
     },
     "roadmap": "Apparna fungerar fristående i dag. Anslutning till en självhostad DiscVault-installation planeras till ett senare skede."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android-beta",
+      "Android",
       "Valfri webbläsare"
     ],
     "caption": "Här körs DiscVault i dag."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Finns det en Android-app?",
         "answer": [
-          "Den är i beta. Begär åtkomst via Discord; godkända testare installerar den via Google Play."
+          "Ja. DiscVault finns på Google Play för Android-telefoner och surfplattor."
         ]
       },
       "legacy": {

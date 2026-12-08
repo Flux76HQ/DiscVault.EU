@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "从 App Store 下载",
     "selfHost": "自托管 DiscVault",
-    "android": "申请 Android 测试版资格",
+    "android": "前往 Google Play 获取",
     "testflight": "加入 TestFlight 测试版",
     "installGuide": "阅读安装指南",
     "migrationGuide": "阅读迁移指南",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "你的电影架，已编好目录。",
     "lead": "DiscVault 记录你拥有的每一部 4K、Blu-ray 和 DVD 电影。扫描条形码，片名、版本和封面会自动填好。",
-    "note": "适用于 iPhone 和 iPad，也可以自托管在你自己的服务器上。Android 版正在测试中。",
+    "note": "适用于 iPhone、iPad 和 Android，也可以自托管在你自己的服务器上。",
     "mediaAlt": "DiscVault 资料库：一面电影封面墙，每张封面都带有 4K、Blu-ray、DVD 或套装标记。"
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "正在测试中。通过 Discord 申请资格；获批的测试用户可通过 Google Play 安装。"
+      "body": "可在 Google Play 获取，适用于 Android 手机和平板电脑。"
     },
     "roadmap": "这些应用目前可独立运行。未来计划支持连接到自托管的 DiscVault 实例。"
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android 测试版",
+      "Android",
       "任意浏览器"
     ],
     "caption": "DiscVault 目前可运行的平台。"
@@ -343,7 +343,7 @@
       "android": {
         "question": "有 Android 应用吗？",
         "answer": [
-          "正在测试中。通过 Discord 申请资格；获批的测试用户可通过 Google Play 安装。"
+          "有。DiscVault 已在 Google Play 上架，适用于 Android 手机和平板电脑。"
         ]
       },
       "legacy": {

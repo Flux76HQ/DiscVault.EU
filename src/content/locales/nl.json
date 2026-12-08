@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Download in de App Store",
     "selfHost": "DiscVault zelf hosten",
-    "android": "Android-bèta aanvragen",
+    "android": "Download via Google Play",
     "testflight": "Doe mee met de TestFlight-bèta",
     "installGuide": "Lees de installatiegids",
     "migrationGuide": "Lees de migratiegids",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Je filmkast, gecatalogiseerd.",
     "lead": "DiscVault houdt elke film bij die je op 4K, Blu-ray of DVD hebt. Scan een barcode en titel, editie en hoes worden vanzelf ingevuld.",
-    "note": "Voor iPhone en iPad, of zelf gehost op je eigen server. Android is in bèta.",
+    "note": "Voor iPhone, iPad en Android, of zelf gehost op je eigen server.",
     "mediaAlt": "De bibliotheek van DiscVault: een wand van filmhoezen, elk met een label voor 4K, Blu-ray, DVD of boxset."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "In bèta. Vraag toegang aan via Discord; goedgekeurde testers installeren via Google Play."
+      "body": "Beschikbaar in Google Play voor Android-telefoons en -tablets."
     },
     "roadmap": "De apps werken nu zelfstandig. Koppeling met een zelfgehoste DiscVault staat gepland voor een later stadium."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android-bèta",
+      "Android",
       "Elke browser"
     ],
     "caption": "Waar DiscVault op dit moment draait."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Is er een Android-app?",
         "answer": [
-          "Die is in bèta. Vraag toegang aan via Discord; goedgekeurde testers installeren hem via Google Play."
+          "Ja. DiscVault is beschikbaar in Google Play voor Android-telefoons en -tablets."
         ]
       },
       "legacy": {

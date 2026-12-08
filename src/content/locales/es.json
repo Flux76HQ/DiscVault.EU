@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Descárgalo en el App Store",
     "selfHost": "Autoalojar DiscVault",
-    "android": "Solicitar acceso a la beta de Android",
+    "android": "Descárgala en Google Play",
     "testflight": "Unirse a la beta de TestFlight",
     "installGuide": "Leer la guía de instalación",
     "migrationGuide": "Leer la guía de migración",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Tu videoteca, catalogada.",
     "lead": "DiscVault lleva la cuenta de todas las películas que tienes en 4K, Blu-ray y DVD. Escanea un código de barras y el título, la edición y la carátula se rellenan solos.",
-    "note": "Para iPhone y iPad, o autoalojado en tu propio servidor. Android está en beta.",
+    "note": "Para iPhone, iPad y Android, o autoalojado en tu propio servidor.",
     "mediaAlt": "La biblioteca de DiscVault: un mural de carátulas de películas, cada una con su distintivo de 4K, Blu-ray, DVD o pack."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "En beta. Solicita acceso en Discord; los testers aprobados instalan desde Google Play."
+      "body": "Disponible en Google Play para teléfonos y tabletas Android."
     },
     "roadmap": "Las aplicaciones funcionan de forma independiente actualmente. Su conexión con una instalación autoalojada de DiscVault está prevista para más adelante."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Beta de Android",
+      "Android",
       "Cualquier navegador"
     ],
     "caption": "Dónde funciona DiscVault hoy."
@@ -343,7 +343,7 @@
       "android": {
         "question": "¿Hay app para Android?",
         "answer": [
-          "Está en beta. Solicita acceso en Discord; los testers aprobados la instalan desde Google Play."
+          "Sí. DiscVault está disponible en Google Play para teléfonos y tabletas Android."
         ]
       },
       "legacy": {
