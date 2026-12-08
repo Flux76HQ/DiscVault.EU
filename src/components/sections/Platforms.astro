@@ -2,7 +2,7 @@
 import '../../styles/sections/platforms.css';
 /**
  * Chapter: the two ways to keep a collection, as a real table, and the ways
- * in: the App Store, the install guide, Google Play.
+ * in: the App Store, Google Play, the install guide.
  */
 import { platformRowIds } from '../../content/structure';
 import type { MarketingContent } from '../../content/types';
@@ -38,6 +38,12 @@ const { platforms, actions } = Astro.props.content;
               <span class="platforms-name">{platforms.columns.ios.name}</span>
               <span class="small note">{platforms.columns.ios.sub}</span>
             </th>
+            <th scope="col" id="android-column">
+              <span class="platforms-name"
+                >{platforms.columns.android.name}</span
+              >
+              <span class="small note">{platforms.columns.android.sub}</span>
+            </th>
             <th scope="col">
               <span class="platforms-name"
                 >{platforms.columns.selfHosted.name}</span
@@ -52,6 +58,7 @@ const { platforms, actions } = Astro.props.content;
               <tr>
                 <th scope="row">{platforms.rows[id].label}</th>
                 <td>{platforms.rows[id].ios}</td>
+                <td>{platforms.rows[id].android}</td>
                 <td>{platforms.rows[id].selfHosted}</td>
               </tr>
             ))
@@ -78,6 +85,16 @@ const { platforms, actions } = Astro.props.content;
                 {actions.testflight}
               </a>
             </td>
+            <td id="android">
+              <a
+                class="button button-quiet"
+                href={GOOGLE_PLAY_URL}
+                data-cta="android"
+                data-rank="secondary"
+              >
+                {actions.android}
+              </a>
+            </td>
             <td>
               <a
                 class="button"
@@ -93,18 +110,6 @@ const { platforms, actions } = Astro.props.content;
       </table>
     </div>
 
-    <div class="platforms-android" id="android" data-rise>
-      <h3 class="platforms-name">{platforms.android.title}</h3>
-      <p>{platforms.android.body}</p>
-      <a
-        class="button button-quiet"
-        href={GOOGLE_PLAY_URL}
-        data-cta="android"
-        data-rank="secondary"
-      >
-        {actions.android}
-      </a>
-    </div>
     <p class="platforms-roadmap note" data-rise>{platforms.roadmap}</p>
   </div>
 </section>

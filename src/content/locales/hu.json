@@ -162,6 +162,10 @@
         "name": "iPhone és iPad",
         "sub": "Az alkalmazás"
       },
+      "android": {
+        "name": "Android",
+        "sub": "Az alkalmazás"
+      },
       "selfHosted": {
         "name": "Saját szerver",
         "sub": "Saját üzemeltetés"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Hol lakik",
         "ios": "Az eszközödön, a saját iCloudodon keresztül szinkronizálva",
+        "android": "Csak az eszközödön, felhőszinkron nélkül",
         "selfHosted": "Egy általad üzemeltetett szerveren"
       },
       "add": {
         "label": "Lemez hozzáadása",
         "ios": "Beolvasás kamerával, keresés vagy kézi bevitel",
+        "android": "Beolvasás kamerával, keresés vagy kézi bevitel",
         "selfHosted": "Vonalkód, keresés vagy teljes importálás"
       },
       "share": {
         "label": "Megosztás",
         "ios": "A saját eszközeid",
+        "android": "A saját eszközöd",
         "selfHosted": "Egy háztartás: meghívók, csoportok és szerepkörök"
       },
       "signin": {
         "label": "Bejelentkezés",
         "ios": "Fiók nélkül",
+        "android": "Fiók nélkül",
         "selfHosted": "Elsősorban jelkulcsok; jelszó, TOTP vagy OpenID Connect, ha úgy szeretnéd"
       },
       "extras": {
         "label": "Ezenkívül",
         "ios": "Siri, Spotlight és Face ID-zár",
+        "android": "Kölcsönzési emlékeztetők, megnézendő lista és színkódolt címkék",
         "selfHosted": "Bővítmények, API-kulcsok, MCP-végpont, biztonsági mentés és visszaállítás"
       },
       "languages": {
         "label": "Nyelvek",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Elérhető a Google Playen Android-telefonokra és -táblagépekre."
     },
     "roadmap": "Az alkalmazások jelenleg önállóan működnek. A saját üzemeltetésű DiscVault-példányhoz való csatlakoztatásuk egy későbbi szakaszra van tervezve."
   },

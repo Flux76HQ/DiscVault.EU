@@ -162,6 +162,10 @@
         "name": "iPhone ve iPad",
         "sub": "Uygulama"
       },
+      "android": {
+        "name": "Android",
+        "sub": "Uygulama"
+      },
       "selfHosted": {
         "name": "Kendi sunucun",
         "sub": "Self-hosted"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Nerede durur",
         "ios": "Cihazında; kendi iCloud’un üzerinden eşzamanlanır",
+        "android": "Yalnızca cihazında, bulut senkronizasyonu olmadan",
         "selfHosted": "Kendi çalıştırdığın bir sunucuda"
       },
       "add": {
         "label": "Disk ekleme",
         "ios": "Kamerayla tara, ara ya da elle yaz",
+        "android": "Kamerayla tara, ara ya da elle yaz",
         "selfHosted": "Barkod, arama ya da toplu içe aktarma"
       },
       "share": {
         "label": "Paylaşım",
         "ios": "Kendi cihazların",
+        "android": "Kendi cihazın",
         "selfHosted": "Bir hane: davetler, gruplar ve roller"
       },
       "signin": {
         "label": "Oturum açma",
         "ios": "Hiç hesap yok",
+        "android": "Hiç hesap yok",
         "selfHosted": "Önce geçiş anahtarları; istersen parola, TOTP ya da OpenID Connect"
       },
       "extras": {
         "label": "Ayrıca",
         "ios": "Siri, Spotlight ve Face ID kilidi",
+        "android": "Ödünç verme hatırlatıcıları, izleme listesi ve renkli etiketler",
         "selfHosted": "Eklentiler, API anahtarları, bir MCP uç noktası, yedekleme ve geri yükleme"
       },
       "languages": {
         "label": "Diller",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Android telefonlar ve tabletler için Google Play’de."
     },
     "roadmap": "Uygulamalar şu anda bağımsız çalışır. Kendi sunucunda barındırılan bir DiscVault kurulumuna bağlanmaları ileriki bir aşama için planlanıyor."
   },

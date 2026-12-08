@@ -162,6 +162,10 @@
         "name": "iPhone a iPad",
         "sub": "Aplikace"
       },
+      "android": {
+        "name": "Android",
+        "sub": "Aplikace"
+      },
       "selfHosted": {
         "name": "Váš vlastní server",
         "sub": "Self-hosted"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Kde je uložená",
         "ios": "Ve vašem zařízení, synchronizovaná přes váš vlastní iCloud",
+        "android": "Jen ve vašem zařízení, bez cloudové synchronizace",
         "selfHosted": "Na serveru, který sami provozujete"
       },
       "add": {
         "label": "Přidání disku",
         "ios": "Naskenujte fotoaparátem, vyhledejte nebo zadejte ručně",
+        "android": "Naskenujte fotoaparátem, vyhledejte nebo zadejte ručně",
         "selfHosted": "Čárový kód, vyhledávání nebo celý import"
       },
       "share": {
         "label": "Sdílení",
         "ios": "Vaše vlastní zařízení",
+        "android": "Vaše vlastní zařízení",
         "selfHosted": "Domácnost: pozvánky, skupiny a role"
       },
       "signin": {
         "label": "Přihlášení",
         "ios": "Úplně bez účtu",
+        "android": "Úplně bez účtu",
         "selfHosted": "Nejdřív přístupové klíče; heslo, TOTP nebo OpenID Connect, pokud jim dáváte přednost"
       },
       "extras": {
         "label": "Dále nabízí",
         "ios": "Siri, Spotlight a zámek přes Face ID",
+        "android": "Připomínky půjček, seznam k vidění a barevné štítky",
         "selfHosted": "Pluginy, klíče API, koncový bod MCP, zálohování a obnovení"
       },
       "languages": {
         "label": "Jazyky",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Dostupné na Google Play pro telefony a tablety s Androidem."
     },
     "roadmap": "Aplikace dnes fungují samostatně. Jejich propojení se self-hostovanou instalací DiscVault je plánováno na později."
   },

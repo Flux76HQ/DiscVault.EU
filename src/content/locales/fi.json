@@ -162,6 +162,10 @@
         "name": "iPhone ja iPad",
         "sub": "Sovellus"
       },
+      "android": {
+        "name": "Android",
+        "sub": "Sovellus"
+      },
       "selfHosted": {
         "name": "Oma palvelimesi",
         "sub": "Itse ylläpidetty"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Missä se asuu",
         "ios": "Laitteellasi, synkronoituna oman iCloudisi kautta",
+        "android": "Vain laitteellasi, ilman pilvisynkronointia",
         "selfHosted": "Palvelimella, jota itse ylläpidät"
       },
       "add": {
         "label": "Levyn lisääminen",
         "ios": "Skannaa kameralla, hae tai kirjoita itse",
+        "android": "Skannaa kameralla, hae tai kirjoita itse",
         "selfHosted": "Viivakoodi, haku tai kokonainen tuonti"
       },
       "share": {
         "label": "Jakaminen",
         "ios": "Omat laitteesi",
+        "android": "Oma laitteesi",
         "selfHosted": "Kotitalous: kutsut, ryhmät ja roolit"
       },
       "signin": {
         "label": "Kirjautuminen",
         "ios": "Ei tiliä lainkaan",
+        "android": "Ei tiliä lainkaan",
         "selfHosted": "Ensisijaisesti pääsyavaimet; halutessasi salasana, TOTP tai OpenID Connect"
       },
       "extras": {
         "label": "Lisäksi",
         "ios": "Siri, Spotlight ja Face ID -lukitus",
+        "android": "Lainamuistutukset, katselulista ja värikoodatut tunnisteet",
         "selfHosted": "Lisäosat, API-avaimet, MCP-päätepiste, varmuuskopiointi ja palautus"
       },
       "languages": {
         "label": "Kielet",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Saatavilla Google Playssa Android-puhelimille ja -tableteille."
     },
     "roadmap": "Sovellukset toimivat tällä hetkellä itsenäisesti. Niiden yhdistäminen itse ylläpidettyyn DiscVault-asennukseen on suunnitteilla myöhemmin."
   },

@@ -162,6 +162,10 @@
         "name": "iPhone y iPad",
         "sub": "La app"
       },
+      "android": {
+        "name": "Android",
+        "sub": "La app"
+      },
       "selfHosted": {
         "name": "Tu propio servidor",
         "sub": "Autoalojado"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Dónde vive",
         "ios": "En tu dispositivo, sincronizada con tu propio iCloud",
+        "android": "Solo en tu dispositivo, sin sincronización en la nube",
         "selfHosted": "En un servidor que tú gestionas"
       },
       "add": {
         "label": "Añadir un disco",
         "ios": "Escanea con la cámara, busca o escríbelo a mano",
+        "android": "Escanea con la cámara, busca o escríbelo a mano",
         "selfHosted": "Código de barras, búsqueda o una importación completa"
       },
       "share": {
         "label": "Compartir",
         "ios": "Tus propios dispositivos",
+        "android": "Tu propio dispositivo",
         "selfHosted": "Un hogar: invitaciones, grupos y roles"
       },
       "signin": {
         "label": "Inicio de sesión",
         "ios": "Sin cuenta alguna",
+        "android": "Sin cuenta alguna",
         "selfHosted": "Primero llaves de acceso; contraseña, TOTP u OpenID Connect si lo prefieres"
       },
       "extras": {
         "label": "También incluye",
         "ios": "Siri, Spotlight y bloqueo con Face ID",
+        "android": "Recordatorios de préstamos, lista de pendientes y etiquetas de colores",
         "selfHosted": "Plugins, claves de API, un endpoint MCP, copia de seguridad y restauración"
       },
       "languages": {
         "label": "Idiomas",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Disponible en Google Play para teléfonos y tabletas Android."
     },
     "roadmap": "Las aplicaciones funcionan de forma independiente actualmente. Su conexión con una instalación autoalojada de DiscVault está prevista para más adelante."
   },

@@ -162,6 +162,10 @@
         "name": "iPhone e iPad",
         "sub": "L’app"
       },
+      "android": {
+        "name": "Android",
+        "sub": "L’app"
+      },
       "selfHosted": {
         "name": "Il tuo server",
         "sub": "Self-hosted"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Dove vive",
         "ios": "Sul tuo dispositivo, sincronizzata tramite il tuo iCloud",
+        "android": "Solo sul tuo dispositivo, senza sincronizzazione cloud",
         "selfHosted": "Su un server che gestisci tu"
       },
       "add": {
         "label": "Aggiungere un disco",
         "ios": "Scansione con la fotocamera, ricerca o inserimento a mano",
+        "android": "Scansione con la fotocamera, ricerca o inserimento a mano",
         "selfHosted": "Codice a barre, ricerca o un’intera importazione"
       },
       "share": {
         "label": "Condivisione",
         "ios": "I tuoi dispositivi",
+        "android": "Il tuo dispositivo",
         "selfHosted": "La famiglia: inviti, gruppi e ruoli"
       },
       "signin": {
         "label": "Accesso",
         "ios": "Nessun account",
+        "android": "Nessun account",
         "selfHosted": "Prima le passkey; password, TOTP o OpenID Connect se preferisci"
       },
       "extras": {
         "label": "Inoltre",
         "ios": "Siri, Spotlight e blocco con Face ID",
+        "android": "Promemoria dei prestiti, lista da guardare e tag colorati",
         "selfHosted": "Plugin, chiavi API, un endpoint MCP, backup e ripristino"
       },
       "languages": {
         "label": "Lingue",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Disponibile su Google Play per telefoni e tablet Android."
     },
     "roadmap": "Le app funzionano attualmente in modo autonomo. Il collegamento a un’installazione DiscVault self-hosted è previsto in una fase successiva."
   },

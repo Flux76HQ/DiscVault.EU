@@ -162,6 +162,10 @@
         "name": "iPhone と iPad",
         "sub": "アプリ"
       },
+      "android": {
+        "name": "Android",
+        "sub": "アプリ"
+      },
       "selfHosted": {
         "name": "自分のサーバー",
         "sub": "セルフホスト"
@@ -171,37 +175,39 @@
       "home": {
         "label": "保存場所",
         "ios": "デバイス上に保存し、自分の iCloud で同期",
+        "android": "端末内のみ、クラウド同期なし",
         "selfHosted": "自分で運用するサーバー上"
       },
       "add": {
         "label": "ディスクの追加",
         "ios": "カメラでスキャン、検索、または手入力",
+        "android": "カメラでスキャン、検索、または手入力",
         "selfHosted": "バーコード、検索、または一括インポート"
       },
       "share": {
         "label": "共有",
         "ios": "自分のデバイス間",
+        "android": "自分の端末",
         "selfHosted": "家族で共有：招待、グループ、ロール"
       },
       "signin": {
         "label": "サインイン",
         "ios": "アカウント不要",
+        "android": "アカウント不要",
         "selfHosted": "パスキー優先。パスワード、TOTP、OpenID Connect も選べます"
       },
       "extras": {
         "label": "そのほか",
         "ios": "Siri、Spotlight、Face ID ロック",
+        "android": "貸出リマインダー、ウォッチリスト、色分けタグ",
         "selfHosted": "プラグイン、API キー、MCP エンドポイント、バックアップと復元"
       },
       "languages": {
         "label": "言語",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Android スマートフォンとタブレット向けに Google Play で提供中です。"
     },
     "roadmap": "アプリは現在スタンドアロンで動作します。セルフホスト版 DiscVault との連携は今後の段階で予定しています。"
   },
