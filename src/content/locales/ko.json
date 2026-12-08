@@ -162,6 +162,10 @@
         "name": "iPhone과 iPad",
         "sub": "앱"
       },
+      "android": {
+        "name": "Android",
+        "sub": "앱"
+      },
       "selfHosted": {
         "name": "내 서버",
         "sub": "셀프 호스팅"
@@ -171,37 +175,39 @@
       "home": {
         "label": "보관 위치",
         "ios": "내 기기에 보관하고 내 iCloud로 동기화",
+        "android": "내 기기에만 저장, 클라우드 동기화 없음",
         "selfHosted": "내가 직접 운영하는 서버"
       },
       "add": {
         "label": "디스크 추가",
         "ios": "카메라로 스캔, 검색 또는 직접 입력",
+        "android": "카메라로 스캔, 검색 또는 직접 입력",
         "selfHosted": "바코드, 검색 또는 전체 가져오기"
       },
       "share": {
         "label": "공유",
         "ios": "내 기기들",
+        "android": "내 기기",
         "selfHosted": "한 가족: 초대, 그룹, 역할"
       },
       "signin": {
         "label": "로그인",
         "ios": "계정이 전혀 필요 없음",
+        "android": "계정이 전혀 필요 없음",
         "selfHosted": "패스키 우선. 원하면 암호, TOTP 또는 OpenID Connect"
       },
       "extras": {
         "label": "그 밖에",
         "ios": "Siri, Spotlight, Face ID 잠금",
+        "android": "대여 알림, 관심 목록, 색상 태그",
         "selfHosted": "플러그인, API 키, MCP 엔드포인트, 백업 및 복원"
       },
       "languages": {
         "label": "언어",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Android 휴대전화와 태블릿용으로 Google Play에서 받을 수 있습니다."
     },
     "roadmap": "앱은 현재 독립적으로 작동합니다. 셀프 호스팅 DiscVault와의 연결은 추후 단계에서 제공할 예정입니다."
   },

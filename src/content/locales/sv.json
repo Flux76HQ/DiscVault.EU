@@ -162,6 +162,10 @@
         "name": "iPhone och iPad",
         "sub": "Appen"
       },
+      "android": {
+        "name": "Android",
+        "sub": "Appen"
+      },
       "selfHosted": {
         "name": "Din egen server",
         "sub": "Self-hosted"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Var den bor",
         "ios": "På din enhet, synkad via din egen iCloud",
+        "android": "Bara på din enhet, utan molnsynk",
         "selfHosted": "På en server du själv kör"
       },
       "add": {
         "label": "Lägga till en skiva",
         "ios": "Skanna med kameran, sök eller skriv in den",
+        "android": "Skanna med kameran, sök eller skriv in den",
         "selfHosted": "Streckkod, sökning eller en hel import"
       },
       "share": {
         "label": "Dela",
         "ios": "Dina egna enheter",
+        "android": "Din egen enhet",
         "selfHosted": "Ett hushåll: inbjudningar, grupper och roller"
       },
       "signin": {
         "label": "Logga in",
         "ios": "Inget konto alls",
+        "android": "Inget konto alls",
         "selfHosted": "Lösennycklar i första hand; lösenord, TOTP eller OpenID Connect om du föredrar det"
       },
       "extras": {
         "label": "Dessutom",
         "ios": "Siri, Spotlight och lås med Face ID",
+        "android": "Utlåningspåminnelser, bevakningslista och färgkodade taggar",
         "selfHosted": "Plugins, API-nycklar, en MCP-slutpunkt, säkerhetskopiering och återställning"
       },
       "languages": {
         "label": "Språk",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Finns på Google Play för Android-telefoner och surfplattor."
     },
     "roadmap": "Apparna fungerar fristående i dag. Anslutning till en självhostad DiscVault-installation planeras till ett senare skede."
   },

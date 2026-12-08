@@ -162,6 +162,10 @@
         "name": "iPhone and iPad",
         "sub": "The app"
       },
+      "android": {
+        "name": "Android",
+        "sub": "The app"
+      },
       "selfHosted": {
         "name": "Your own server",
         "sub": "Self-hosted"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Where it lives",
         "ios": "On your device, synced through your own iCloud",
+        "android": "On your device only, with no cloud sync",
         "selfHosted": "On a server you run"
       },
       "add": {
         "label": "Adding a disc",
         "ios": "Scan with the camera, search or type it in",
+        "android": "Scan with the camera, search or type it in",
         "selfHosted": "Barcode, search or a whole import"
       },
       "share": {
         "label": "Sharing",
         "ios": "Your own devices",
+        "android": "Your own device",
         "selfHosted": "A household: invites, groups and roles"
       },
       "signin": {
         "label": "Signing in",
         "ios": "No account at all",
+        "android": "No account at all",
         "selfHosted": "Passkeys first; password, TOTP or OpenID Connect if you prefer"
       },
       "extras": {
         "label": "Also there",
         "ios": "Siri, Spotlight and Face ID lock",
+        "android": "Lending reminders, watchlist and colour-coded tags",
         "selfHosted": "Plugins, API keys, an MCP endpoint, backup and restore"
       },
       "languages": {
         "label": "Languages",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Available on Google Play for Android phones and tablets."
     },
     "roadmap": "The apps work on their own today. Connecting them to a self-hosted DiscVault is planned for a later stage."
   },

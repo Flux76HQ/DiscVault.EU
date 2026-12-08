@@ -89,13 +89,13 @@ export interface MarketingContent {
     lead: string;
     columns: {
       ios: { name: string; sub: string };
+      android: { name: string; sub: string };
       selfHosted: { name: string; sub: string };
     };
     rows: Record<
       PlatformRowId,
-      { label: string; ios: string; selfHosted: string }
+      { label: string; ios: string; android: string; selfHosted: string }
     >;
-    android: { title: string; body: string };
     roadmap: string;
   };
   selfHosted: {

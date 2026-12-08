@@ -162,6 +162,10 @@
         "name": "iPhone en iPad",
         "sub": "De app"
       },
+      "android": {
+        "name": "Android",
+        "sub": "De app"
+      },
       "selfHosted": {
         "name": "Je eigen server",
         "sub": "Zelf gehost"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Waar het staat",
         "ios": "Op je apparaat, gesynchroniseerd via je eigen iCloud",
+        "android": "Alleen op je apparaat, zonder cloudsynchronisatie",
         "selfHosted": "Op een server die je zelf draait"
       },
       "add": {
         "label": "Een disc toevoegen",
         "ios": "Scan met de camera, zoek of typ het zelf in",
+        "android": "Scan met de camera, zoek of typ het zelf in",
         "selfHosted": "Barcode, zoeken of een complete import"
       },
       "share": {
         "label": "Delen",
         "ios": "Je eigen apparaten",
+        "android": "Je eigen apparaat",
         "selfHosted": "Een huishouden: uitnodigingen, groepen en rollen"
       },
       "signin": {
         "label": "Inloggen",
         "ios": "Helemaal geen account",
+        "android": "Helemaal geen account",
         "selfHosted": "Passkeys voorop; wachtwoord, TOTP of OpenID Connect kan ook"
       },
       "extras": {
         "label": "En verder",
         "ios": "Siri, Spotlight en vergrendeling met Face ID",
+        "android": "Uitleenherinneringen, kijklijst en kleurtags",
         "selfHosted": "Plug-ins, API-sleutels, een MCP-endpoint, back-up en herstel"
       },
       "languages": {
         "label": "Talen",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Beschikbaar in Google Play voor Android-telefoons en -tablets."
     },
     "roadmap": "De apps werken nu zelfstandig. Koppeling met een zelfgehoste DiscVault staat gepland voor een later stadium."
   },

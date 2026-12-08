@@ -162,6 +162,10 @@
         "name": "iPhone i iPad",
         "sub": "Aplikacja"
       },
+      "android": {
+        "name": "Android",
+        "sub": "Aplikacja"
+      },
       "selfHosted": {
         "name": "Własny serwer",
         "sub": "Self-hosted"
@@ -171,37 +175,39 @@
       "home": {
         "label": "Gdzie mieszka",
         "ios": "Na Twoim urządzeniu, synchronizowana przez Twój iCloud",
+        "android": "Tylko na twoim urządzeniu, bez synchronizacji w chmurze",
         "selfHosted": "Na serwerze, który prowadzisz"
       },
       "add": {
         "label": "Dodawanie płyty",
         "ios": "Skanuj aparatem, szukaj albo wpisz ręcznie",
+        "android": "Skanuj aparatem, szukaj albo wpisz ręcznie",
         "selfHosted": "Kod kreskowy, wyszukiwanie albo cały import"
       },
       "share": {
         "label": "Udostępnianie",
         "ios": "Twoje własne urządzenia",
+        "android": "Twoje własne urządzenie",
         "selfHosted": "Domownicy: zaproszenia, grupy i role"
       },
       "signin": {
         "label": "Logowanie",
         "ios": "Bez żadnego konta",
+        "android": "Bez żadnego konta",
         "selfHosted": "Najpierw klucze dostępu; hasło, TOTP lub OpenID Connect, jeśli wolisz"
       },
       "extras": {
         "label": "Poza tym",
         "ios": "Siri, Spotlight i blokada Face ID",
+        "android": "Przypomnienia o pożyczkach, lista do obejrzenia i kolorowe tagi",
         "selfHosted": "Wtyczki, klucze API, punkt końcowy MCP, kopia zapasowa i przywracanie"
       },
       "languages": {
         "label": "Języki",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "Dostępne w Google Play na telefony i tablety z Androidem."
     },
     "roadmap": "Aplikacje działają obecnie samodzielnie. Połączenie ich z samodzielnie hostowanym DiscVault jest planowane na późniejszym etapie."
   },

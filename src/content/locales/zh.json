@@ -162,6 +162,10 @@
         "name": "iPhone 和 iPad",
         "sub": "应用"
       },
+      "android": {
+        "name": "Android",
+        "sub": "应用"
+      },
       "selfHosted": {
         "name": "你自己的服务器",
         "sub": "自托管"
@@ -171,37 +175,39 @@
       "home": {
         "label": "保存位置",
         "ios": "在你的设备上，通过你自己的 iCloud 同步",
+        "android": "仅保存在你的设备上，无云同步",
         "selfHosted": "在你自己运行的服务器上"
       },
       "add": {
         "label": "添加光盘",
         "ios": "用相机扫描、搜索或手动输入",
+        "android": "用相机扫描、搜索或手动输入",
         "selfHosted": "条形码、搜索或整批导入"
       },
       "share": {
         "label": "共享",
         "ios": "你自己的设备",
+        "android": "你自己的设备",
         "selfHosted": "一个家庭：邀请、群组和角色"
       },
       "signin": {
         "label": "登录",
         "ios": "完全不需要账户",
+        "android": "完全不需要账户",
         "selfHosted": "通行密钥优先；也可以用密码、TOTP 或 OpenID Connect"
       },
       "extras": {
         "label": "还有",
         "ios": "Siri、Spotlight 和 Face ID 锁定",
+        "android": "借出提醒、待看清单和彩色标签",
         "selfHosted": "插件、API 密钥、MCP 端点、备份与恢复"
       },
       "languages": {
         "label": "语言",
         "ios": "13",
+        "android": "9",
         "selfHosted": "29"
       }
-    },
-    "android": {
-      "title": "Android",
-      "body": "可在 Google Play 获取，适用于 Android 手机和平板电脑。"
     },
     "roadmap": "这些应用目前可独立运行。未来计划支持连接到自托管的 DiscVault 实例。"
   },
