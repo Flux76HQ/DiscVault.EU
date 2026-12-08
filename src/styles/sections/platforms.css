@@ -118,6 +118,14 @@
   .platforms-table .platforms-name {
     font-size: 1.25rem;
   }
+  /* Three answers side by side: long words (German, Finnish) break instead of
+     pushing the page wider than the screen. */
+  .platforms-table td,
+  .platforms-table th {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
   .platforms-table tbody tr {
     margin-bottom: 0.5rem;
     border-radius: var(--radius);
