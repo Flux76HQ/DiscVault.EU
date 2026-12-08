@@ -74,7 +74,7 @@ for (const name of [
   'APP_STORE_URL',
   'TESTFLIGHT_URL',
   'DISCORD_URL',
-  'ANDROID_BETA_SIGNUP_URL',
+  'GOOGLE_PLAY_URL',
   'DOCS_URL',
   'LEGACY_PATH',
 ]) {
@@ -83,7 +83,7 @@ for (const name of [
 const appStore = config.APP_STORE_URL;
 const testflight = config.TESTFLIGHT_URL;
 const discord = config.DISCORD_URL;
-const androidBeta = config.ANDROID_BETA_SIGNUP_URL;
+const googlePlay = config.GOOGLE_PLAY_URL;
 const docs = config.DOCS_URL;
 const legacyPath = config.LEGACY_PATH;
 const obsoleteDiscord = 'https://discord.gg/6fEXZV8A';
@@ -307,7 +307,7 @@ function checkCtaLinks(file, document, homePath) {
     'app-store': (href) => href === appStore,
     // The install guide may point deeper into the docs than the docs root.
     'self-hosted': (href) => href.startsWith(docs),
-    android: (href) => href === androidBeta,
+    android: (href) => href === googlePlay,
     testflight: (href) => href === testflight,
   };
   for (const node of descendants(document.root)) {
@@ -330,10 +330,10 @@ function checkCtaLinks(file, document, homePath) {
     if (!targets[kind](node.attrs.href)) {
       fail(`${where} points at ${node.attrs.href}`);
     }
-    // A beta is never the main action: TestFlight and the Android beta stay
-    // below the two released ways in.
+    // A beta is never the main action: TestFlight stays below the released
+    // ways in, and Android stays below the two main actions.
     if (rank === 'primary' && (kind === 'testflight' || kind === 'android')) {
-      fail(`${where} promotes a beta route as a primary action`);
+      fail(`${where} promotes a secondary route as a primary action`);
     }
   }
 

@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Lataa App Storesta",
     "selfHost": "Asenna DiscVault omalle palvelimelle",
-    "android": "Pyydä pääsyä Android-betaan",
+    "android": "Hanki Google Playsta",
     "testflight": "Liity TestFlight-betaan",
     "installGuide": "Lue asennusohje",
     "migrationGuide": "Lue siirto-ohje",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Elokuvahyllysi, luetteloituna.",
     "lead": "DiscVault pitää kirjaa jokaisesta elokuvasta, jonka omistat 4K-, Blu-ray- tai DVD-levyllä. Skannaa viivakoodi, niin nimi, julkaisu ja kansi täyttyvät itsestään.",
-    "note": "iPhonelle ja iPadille, tai itse ylläpidettynä omalla palvelimellasi. Android on betassa.",
+    "note": "iPhonelle, iPadille ja Androidille, tai itse ylläpidettynä omalla palvelimellasi.",
     "mediaAlt": "DiscVaultin kirjasto: seinällinen elokuvien kansia, joista jokaisessa on 4K-, Blu-ray-, DVD- tai boksimerkki."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "Betassa. Pyydä pääsyä Discordissa; hyväksytyt testaajat asentavat Google Playn kautta."
+      "body": "Saatavilla Google Playssa Android-puhelimille ja -tableteille."
     },
     "roadmap": "Sovellukset toimivat tällä hetkellä itsenäisesti. Niiden yhdistäminen itse ylläpidettyyn DiscVault-asennukseen on suunnitteilla myöhemmin."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android-beta",
+      "Android",
       "Mikä tahansa selain"
     ],
     "caption": "Missä DiscVault toimii tänään."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Onko Android-sovellusta?",
         "answer": [
-          "Se on betassa. Pyydä pääsyä Discordissa; hyväksytyt testaajat asentavat sen Google Playn kautta."
+          "Kyllä. DiscVault on saatavilla Google Playssa Android-puhelimille ja -tableteille."
         ]
       },
       "legacy": {

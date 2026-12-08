@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Letölthető az App Store-ból",
     "selfHost": "DiscVault futtatása saját szerveren",
-    "android": "Hozzáférés kérése az Android bétához",
+    "android": "Letöltés a Google Playről",
     "testflight": "Csatlakozás a TestFlight bétához",
     "installGuide": "Telepítési útmutató megnyitása",
     "migrationGuide": "Migrálási útmutató megnyitása",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "A filmespolcod, katalogizálva.",
     "lead": "A DiscVault számon tartja minden filmedet, amely 4K, Blu-ray vagy DVD lemezen megvan. Olvass be egy vonalkódot, és a cím, a kiadás és a borító magától kitöltődik.",
-    "note": "iPhone-ra és iPadre, vagy saját szerveren futtatva. Az Android béta állapotban van.",
+    "note": "iPhone-ra, iPadre és Androidra, vagy saját szerveren futtatva.",
     "mediaAlt": "A DiscVault könyvtára: filmborítókból álló fal, mindegyiken 4K, Blu-ray, DVD vagy díszdoboz jelvény."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "Bétában. Kérj hozzáférést a Discordon; a jóváhagyott tesztelők a Google Playen keresztül telepítenek."
+      "body": "Elérhető a Google Playen Android-telefonokra és -táblagépekre."
     },
     "roadmap": "Az alkalmazások jelenleg önállóan működnek. A saját üzemeltetésű DiscVault-példányhoz való csatlakoztatásuk egy későbbi szakaszra van tervezve."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android béta",
+      "Android",
       "Bármilyen böngésző"
     ],
     "caption": "Itt fut ma a DiscVault."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Van Android-alkalmazás?",
         "answer": [
-          "Bétában van. Kérj hozzáférést a Discordon; a jóváhagyott tesztelők a Google Playen keresztül telepítik."
+          "Igen. A DiscVault elérhető a Google Playen Android-telefonokra és -táblagépekre."
         ]
       },
       "legacy": {

@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "App Store からダウンロード",
     "selfHost": "DiscVault をセルフホストする",
-    "android": "Android ベータ版へのアクセスを申請",
+    "android": "Google Play で手に入れよう",
     "testflight": "TestFlight ベータに参加",
     "installGuide": "インストールガイドを読む",
     "migrationGuide": "移行ガイドを読む",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "映画の棚を、カタログに。",
     "lead": "DiscVault は、4K、Blu-ray、DVD で持っている映画をすべて記録します。バーコードをスキャンすれば、タイトル、エディション、カバーが自動で入力されます。",
-    "note": "iPhone と iPad で、または自分のサーバーでセルフホスト。Android はベータ版です。",
+    "note": "iPhone、iPad、Android で、または自分のサーバーでセルフホスト。",
     "mediaAlt": "DiscVault のライブラリ：映画のカバーが並ぶ壁。それぞれに 4K、Blu-ray、DVD、ボックスセットのバッジが付いている。"
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "ベータ版です。Discord でアクセスを申請してください。承認されたテスターは Google Play からインストールできます。"
+      "body": "Android スマートフォンとタブレット向けに Google Play で提供中です。"
     },
     "roadmap": "アプリは現在スタンドアロンで動作します。セルフホスト版 DiscVault との連携は今後の段階で予定しています。"
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android ベータ",
+      "Android",
       "あらゆるブラウザ"
     ],
     "caption": "現在 DiscVault が動く場所。"
@@ -343,7 +343,7 @@
       "android": {
         "question": "Android アプリはありますか？",
         "answer": [
-          "ベータ版です。Discord でアクセスを申請してください。承認されたテスターは Google Play からインストールできます。"
+          "はい。DiscVault は Android スマートフォンとタブレット向けに Google Play で提供されています。"
         ]
       },
       "legacy": {

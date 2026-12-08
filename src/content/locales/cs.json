@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Stáhnout v App Store",
     "selfHost": "Provozovat DiscVault sami",
-    "android": "Požádat o přístup k Android beta verzi",
+    "android": "Stáhnout z Google Play",
     "testflight": "Zapojit se do bety v TestFlight",
     "installGuide": "Přečíst instalační příručku",
     "migrationGuide": "Přečíst příručku k migraci",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Vaše filmová polička v katalogu.",
     "lead": "DiscVault eviduje každý film, který vlastníte na 4K, Blu-ray a DVD. Naskenujte čárový kód a název, edice i obal se doplní samy.",
-    "note": "Pro iPhone a iPad, nebo na vašem vlastním serveru. Android je v betě.",
+    "note": "Pro iPhone, iPad a Android, nebo na vašem vlastním serveru.",
     "mediaAlt": "Knihovna DiscVault: stěna filmových obalů, každý s odznakem 4K, Blu-ray, DVD nebo boxu."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "V betě. Požádejte o přístup přes Discord; schválení testeři instalují přes Google Play."
+      "body": "Dostupné na Google Play pro telefony a tablety s Androidem."
     },
     "roadmap": "Aplikace dnes fungují samostatně. Jejich propojení se self-hostovanou instalací DiscVault je plánováno na později."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Beta pro Android",
+      "Android",
       "Libovolný prohlížeč"
     ],
     "caption": "Kde DiscVault běží dnes."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Existuje aplikace pro Android?",
         "answer": [
-          "Je v betě. Požádejte o přístup přes Discord; schválení testeři ji instalují přes Google Play."
+          "Ano. DiscVault je dostupný na Google Play pro telefony a tablety s Androidem."
         ]
       },
       "legacy": {

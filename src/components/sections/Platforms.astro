@@ -2,12 +2,12 @@
 import '../../styles/sections/platforms.css';
 /**
  * Chapter: the two ways to keep a collection, as a real table, and the ways
- * in: the App Store, the install guide, the Android beta.
+ * in: the App Store, the install guide, Google Play.
  */
 import { platformRowIds } from '../../content/structure';
 import type { MarketingContent } from '../../content/types';
 import {
-  ANDROID_BETA_SIGNUP_URL,
+  GOOGLE_PLAY_URL,
   APP_STORE_URL,
   DOCS_URL,
   TESTFLIGHT_URL,
@@ -98,7 +98,7 @@ const { platforms, actions } = Astro.props.content;
       <p>{platforms.android.body}</p>
       <a
         class="button button-quiet"
-        href={ANDROID_BETA_SIGNUP_URL}
+        href={GOOGLE_PLAY_URL}
         data-cta="android"
         data-rank="secondary"
       >

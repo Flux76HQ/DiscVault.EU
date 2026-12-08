@@ -34,7 +34,7 @@
   "actions": {
     "appStore": "Hent i App Store",
     "selfHost": "Host DiscVault selv",
-    "android": "Anmod om adgang til Android-betaen",
+    "android": "Hent den på Google Play",
     "testflight": "Deltag i TestFlight-betaen",
     "installGuide": "Læs installationsvejledningen",
     "migrationGuide": "Læs migreringsvejledningen",
@@ -49,7 +49,7 @@
   "hero": {
     "title": "Din filmhylde, katalogiseret.",
     "lead": "DiscVault holder styr på alle de film, du ejer på 4K, Blu-ray og DVD. Scan en stregkode, så udfylder titel, udgave og cover sig selv.",
-    "note": "Til iPhone og iPad, eller self-hostet på din egen server. Android er i beta.",
+    "note": "Til iPhone, iPad og Android, eller self-hostet på din egen server.",
     "mediaAlt": "DiscVault-biblioteket: en væg af filmcovere, hver med et mærke for 4K, Blu-ray, DVD eller bokssæt."
   },
   "collect": {
@@ -201,7 +201,7 @@
     },
     "android": {
       "title": "Android",
-      "body": "I beta. Anmod om adgang via Discord; godkendte testere installerer via Google Play."
+      "body": "Fås på Google Play til Android-telefoner og -tablets."
     },
     "roadmap": "Appsene fungerer selvstændigt i dag. Tilslutning til en self-hostet DiscVault-installation er planlagt til et senere tidspunkt."
   },
@@ -247,7 +247,7 @@
       "Docker",
       "Unraid",
       "Home Assistant",
-      "Android-beta",
+      "Android",
       "Enhver browser"
     ],
     "caption": "Her kører DiscVault i dag."
@@ -343,7 +343,7 @@
       "android": {
         "question": "Findes der en Android-app?",
         "answer": [
-          "Den er i beta. Anmod om adgang via Discord; godkendte testere installerer den via Google Play."
+          "Ja. DiscVault fås på Google Play til Android-telefoner og -tablets."
         ]
       },
       "legacy": {
