@@ -4,7 +4,7 @@
         </p>
 
         <p class="legal-meta">
-          <strong>Last updated:</strong> 18 November 2026 &nbsp;·&nbsp;
+          <strong>Last updated:</strong> 22 December 2026 &nbsp;·&nbsp;
           <strong>Applies to:</strong> DiscVault for iOS, iPadOS, and Android, and
           the anonymous installation count of the iOS and iPadOS app and of DiscVault
           servers you host yourself (Section 5)
@@ -13,7 +13,7 @@
         <div class="legal-callout">
           <p>
             <strong>In short:</strong> DiscVault for iOS, iPadOS, and Android runs no
-            advertising, no third-party tracking, and no analytics SDK, and requires no
+            advertising and no third-party tracking, and requires no
             DiscVault account. Your library stays on your device: the apps are
             standalone and do not upload or sync your collection, watchlist, or watch
             history. All app versions can make user-initiated, limited metadata lookups
@@ -24,7 +24,7 @@
             requests carry a pseudonymous installation token (Section 4). Once a day, without any
             identifier, the iOS and iPadOS app and a DiscVault server you host yourself
             tell us that they are in use; on a server its owner can turn that off
-            (Section 5).
+            (Section 5). The iPhone and iPad app also reports Pro purchases to RevenueCat (Section 6).
           </p>
         </div>
 
@@ -45,7 +45,7 @@
         <ul>
           <li><strong>Local-first.</strong> The core app works fully offline, storing your library on your device.</li>
           <li><strong>No account required.</strong> You can use the app without signing up or giving us any personal details.</li>
-          <li><strong>No tracking.</strong> No analytics SDKs, no advertising, no profiling, no data brokers.</li>
+          <li><strong>No tracking.</strong> No advertising, no profiling, no data brokers. The one third-party SDK that reports anything is RevenueCat, for purchases (Section 6).</li>
           <li><strong>Standalone.</strong> The app does not upload or sync your collection, watchlist, or watch history.</li>
           <li><strong>Data minimisation.</strong> MovieVault receives only what it needs to answer “what disc is this?”. If you configure TMDB, the app contacts TMDB directly and does not route that request through us.</li>
         </ul>
@@ -231,7 +231,33 @@
           nothing that identifies you or your device.
         </p>
 
-        <h2>6. Camera</h2>
+        <h2>6. Pro purchases (RevenueCat, iOS and iPadOS)</h2>
+        <p>
+          DiscVault Pro is bought through Apple, and Apple decides whether you own it. To see
+          sales and refunds, the iPhone and iPad app (version 27.2.0 and later) also reports
+          purchases to <strong>RevenueCat, Inc.</strong> in the United States, which processes
+          this data on our behalf under a data processing agreement. Apple also sends RevenueCat
+          a notification about a purchase or refund, including purchases made in an earlier
+          version of the app.
+        </p>
+        <p><strong>What RevenueCat receives:</strong></p>
+        <ul>
+          <li>A <strong>random identifier</strong> that RevenueCat’s software creates for the installation. It is not your Apple ID and we do not add a name, email address or any other attribute to it.</li>
+          <li>For a purchase or refund: the product, price, currency, country of the store, dates and Apple’s transaction identifiers.</li>
+          <li>Technical details sent when the app contacts RevenueCat, which it does when it starts, also if you never buy anything: app version, platform and system version, language or region setting, and your IP address.</li>
+        </ul>
+        <p>
+          Your collection, watchlist and watch history are never sent. RevenueCat is not used
+          for advertising or tracking and does not decide what you can use in the app. Legal
+          basis under the GDPR: our <strong>legitimate interest</strong> (Art. 6(1)(f)) in
+          knowing our sales and handling refunds. The data is kept as long as we need it for
+          those purposes and our accounts. To ask for deletion, email
+          <a href="mailto:privacy@discvault.eu">privacy@discvault.eu</a> with the date of your
+          purchase so that we can find the record. See also the
+          <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.
+        </p>
+
+        <h2>7. Camera</h2>
         <p>
           The app asks for camera access only so you can scan a disc’s barcode when adding a
           title. Scanning is performed on your device using the platform’s on-device
@@ -241,16 +267,16 @@
           decline camera access and add titles manually instead.
         </p>
 
-        <h2>7. What we do not do</h2>
+        <h2>8. What we do not do</h2>
         <ul>
-          <li>We do not use analytics SDKs and do not collect statistics about what you do in the apps. The only count we keep is the anonymous installation count described in Section 5: whether an installation was in use on a day, nothing about how.</li>
+          <li>We do not collect statistics about what you do in the apps. The only count we keep is the anonymous installation count described in Section 5: whether an installation was in use on a day, nothing about how. Purchase reporting is described in Section 6.</li>
           <li>We do not show advertising or use advertising identifiers.</li>
           <li>We do not use third-party tracking or profiling SDKs.</li>
           <li>We do not sell or share your data with data brokers.</li>
           <li>We do not access your location, contacts, photos, or microphone.</li>
         </ul>
 
-        <h2>8. Data retention</h2>
+        <h2>9. Data retention</h2>
         <p>
           We do not retain a copy of your library. Local data remains on your device until
           you delete it or uninstall the app. Your optional TMDB key remains in secure
@@ -266,23 +292,24 @@
           privacy policy.
         </p>
 
-        <h2>9. International transfers</h2>
+        <h2>10. International transfers</h2>
         <p>
           MovieVault is hosted in the European Union. If you use the app from outside the
           EU, your MovieVault barcode or search request is processed on EU-based
           infrastructure. The same holds for the daily installation-count report of the
           app and of a self-hosted server (Section 5). If you configure TMDB, the app sends that request directly to
           TMDB, which may process data in the locations described in its privacy policy.
-          DiscVault and Flux76 do not route or copy the direct TMDB request.
+          DiscVault and Flux76 do not route or copy the direct TMDB request. The purchase data
+          described in Section 6 is processed by RevenueCat in the United States.
         </p>
 
-        <h2>10. Children’s privacy</h2>
+        <h2>11. Children’s privacy</h2>
         <p>
           DiscVault is a general-audience collection tool and is not directed at children.
           It does not knowingly collect personal information from children.
         </p>
 
-        <h2>11. Your rights</h2>
+        <h2>12. Your rights</h2>
         <p>
           Because the app is local-first and we hold almost no personal data about you, most
           data control is directly in your hands: delete titles in the app, or uninstall to
@@ -299,7 +326,7 @@
           privacy policy.
         </p>
 
-        <h2>12. Third-party metadata and artwork</h2>
+        <h2>13. Third-party metadata and artwork</h2>
         <p>
           Titles, descriptions, and cover art returned by MovieVault or TMDB originate
           from third-party sources and belong to their respective owners. They are
@@ -307,14 +334,14 @@
           purposes only.
         </p>
 
-        <h2>13. Changes to this policy</h2>
+        <h2>14. Changes to this policy</h2>
         <p>
           We may update this policy as the app evolves. Material changes will be reflected on
           this page with a new “Last updated” date. Continued use of the app after an update
           means you accept the revised policy.
         </p>
 
-        <h2>14. Contact</h2>
+        <h2>15. Contact</h2>
         <p>
           DiscVault — Flux76<br />
           <a href="mailto:privacy@discvault.eu">privacy@discvault.eu</a>
