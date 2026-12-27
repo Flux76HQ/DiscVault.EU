@@ -49,7 +49,7 @@
         <ul>
           <li><strong>Lokaal eerst.</strong> De kern van de app werkt volledig offline en bewaart je collectie op je toestel.</li>
           <li><strong>Geen account nodig.</strong> Je kunt de app gebruiken zonder je aan te melden of ons persoonsgegevens te geven.</li>
-          <li><strong>Geen tracking.</strong> Geen advertenties, geen profilering, geen databrokers. De enige SDK van een derde partij die iets meldt is RevenueCat, voor aankopen (paragraaf 6).</li>
+          <li><strong>Geen tracking.</strong> Geen advertenties, geen profilering, geen databrokers. Twee onderdelen van derden in de apps versturen zelf gegevens: RevenueCat voor aankopen (paragraaf 6) en, op Android, de barcodescanner van Google (paragraaf 7).</li>
           <li><strong>Werkt op zichzelf.</strong> Je hebt geen server nodig. Synchroniseren en bijdragen kies je zelf, en wij ontvangen je collectie, watchlist of kijkgeschiedenis niet.</li>
           <li><strong>Dataminimalisatie.</strong> MovieVault ontvangt alleen wat nodig is om te bepalen “welke schijf is dit?”. Als je TMDB configureert, neemt de app rechtstreeks contact op met TMDB en loopt dat verzoek niet via ons.</li>
         </ul>
@@ -297,7 +297,7 @@
         <ul>
           <li>Een <strong>willekeurige identificatie</strong> die de software van RevenueCat voor de installatie aanmaakt. Het is niet je Apple ID of Google-account, en wij voegen er geen naam, e-mailadres of ander kenmerk aan toe.</li>
           <li>Bij een aankoop of terugbetaling: het product, de prijs, de valuta, het land van de winkel, datums en de transactienummers van de winkel (op Android ook het aankooptoken van Google Play).</li>
-          <li>Technische gegevens die meegaan als de app contact opneemt met RevenueCat, wat bij het opstarten gebeurt, ook als je nooit iets koopt: appversie, platform en systeemversie, taal- of regio-instelling en je IP-adres. De Android-app stuurt ook het merk en model van je toestel mee.</li>
+          <li>Technische gegevens die meegaan als de app contact opneemt met RevenueCat, wat bij het opstarten gebeurt, ook als je nooit iets koopt: appversie, platform en systeemversie, taal- of regio-instelling en je IP-adres. RevenueCat kan uit dat IP-adres je land afleiden. De Android-app stuurt ook het merk en model van je toestel mee.</li>
         </ul>
         <p>
           Je collectie, watchlist en kijkgeschiedenis worden nooit verzonden. RevenueCat wordt
@@ -318,6 +318,15 @@
           een foto van je toestel kiezen. Barcodes worden op je toestel gelezen; alleen het
           nummer gaat naar MovieVault (paragraaf 4). Je kunt cameratoegang weigeren en
           titels handmatig toevoegen.
+        </p>
+        <p>
+          <strong>Barcodescanner op Android.</strong> De Android-app scant met Google ML Kit.
+          Beelden blijven op je toestel, maar ML Kit stuurt Google wel technische gegevens:
+          toestelmodel en systeemversie, naam en versie van de app, een identificatie voor de
+          installatie en prestatie- en foutgegevens. Google gebruikt die voor diagnostiek en
+          gebruiksanalyse. Zie
+          <a href="https://developers.google.com/ml-kit/android-data-disclosure">Googles toelichting op ML Kit</a> en het
+          <a href="https://policies.google.com/privacy">privacybeleid van Google</a>.
         </p>
         <p>
           Foto’s die je bij een titel zet, horen bij je collectie en gaan mee naar je eigen
@@ -368,7 +377,7 @@
           EU-infrastructuur. Hetzelfde geldt voor de dagelijkse melding van de
           installatietelling, van de app en van een self-hosted server (paragraaf 5). Als je TMDB configureert, verstuurt de app dat verzoek
           rechtstreeks naar TMDB, dat gegevens kan verwerken op de locaties die in
-          zijn privacyverklaring worden beschreven. DiscVault en Flux76 leiden het rechtstreekse TMDB-verzoek niet door en kopieren het niet. Een hoesfoto die je laat herkennen, wordt verwerkt door de AI-aanbieder die je gebruikt, mogelijk buiten de EU. De aankoopgegevens uit paragraaf 6 verwerkt RevenueCat in de Verenigde Staten.
+          zijn privacyverklaring worden beschreven. DiscVault en Flux76 leiden het rechtstreekse TMDB-verzoek niet door en kopieren het niet. Een hoesfoto die je laat herkennen, wordt verwerkt door de AI-aanbieder die je gebruikt, mogelijk buiten de EU. De gegevens van ML Kit uit paragraaf 7 verwerkt Google, mogelijk buiten de EU. De aankoopgegevens uit paragraaf 6 verwerkt RevenueCat in de Verenigde Staten.
         </p>
 
         <h2>11. Privacy van kinderen</h2>

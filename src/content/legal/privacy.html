@@ -46,7 +46,7 @@
         <ul>
           <li><strong>Local-first.</strong> The core app works fully offline, storing your library on your device.</li>
           <li><strong>No account required.</strong> You can use the app without signing up or giving us any personal details.</li>
-          <li><strong>No tracking.</strong> No advertising, no profiling, no data brokers. The one third-party SDK that reports anything is RevenueCat, for purchases (Section 6).</li>
+          <li><strong>No tracking.</strong> No advertising, no profiling, no data brokers. Two third-party components in the apps send data of their own: RevenueCat for purchases (Section 6) and, on Android, Google’s barcode scanner (Section 7).</li>
           <li><strong>Works on its own.</strong> No server is needed. Syncing and contributing are your own choice, and we do not receive your collection, watchlist, or watch history.</li>
           <li><strong>Data minimisation.</strong> MovieVault receives only what it needs to answer “what disc is this?”. If you configure TMDB, the app contacts TMDB directly and does not route that request through us.</li>
         </ul>
@@ -274,7 +274,7 @@
         <ul>
           <li>A <strong>random identifier</strong> that RevenueCat’s software creates for the installation. It is not your Apple ID or Google account, and we do not add a name, email address or any other attribute to it.</li>
           <li>For a purchase or refund: the product, price, currency, country of the store, dates and the store’s transaction identifiers (on Android including the Google Play purchase token).</li>
-          <li>Technical details sent when the app contacts RevenueCat, which it does when it starts, also if you never buy anything: app version, platform and system version, language or region setting, and your IP address. The Android app also sends the make and model of your device.</li>
+          <li>Technical details sent when the app contacts RevenueCat, which it does when it starts, also if you never buy anything: app version, platform and system version, language or region setting, and your IP address. RevenueCat may derive your country from that IP address. The Android app also sends the make and model of your device.</li>
         </ul>
         <p>
           Your collection, watchlist and watch history are never sent. RevenueCat is not used
@@ -293,6 +293,15 @@
           your covers, spines, inserts and discs. You can also pick a photo from your device.
           Barcode scanning happens on your device; only the decoded number is sent to
           MovieVault (Section 4). You can decline camera access and add titles manually.
+        </p>
+        <p>
+          <strong>Barcode scanner on Android.</strong> The Android app scans with Google ML
+          Kit. Images stay on your device, but ML Kit sends Google technical data: device
+          model and system version, app name and version, an identifier for the
+          installation, and performance and error data. Google uses this for diagnostics and
+          usage analytics. See
+          <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosure</a> and the
+          <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
         </p>
         <p>
           Photos you add to a title are stored with your library and travel with it to your
@@ -342,7 +351,7 @@
           infrastructure. The same holds for the daily installation-count report of the
           app and of a self-hosted server (Section 5). If you configure TMDB, the app sends that request directly to
           TMDB, which may process data in the locations described in its privacy policy.
-          DiscVault and Flux76 do not route or copy the direct TMDB request. A cover photo you choose to have recognised is processed by the AI provider you use, which may be outside the EU. The purchase data described in Section 6 is processed by RevenueCat in the United States.
+          DiscVault and Flux76 do not route or copy the direct TMDB request. A cover photo you choose to have recognised is processed by the AI provider you use, which may be outside the EU. The ML Kit data described in Section 7 is processed by Google, which may do so outside the EU. The purchase data described in Section 6 is processed by RevenueCat in the United States.
         </p>
 
         <h2>11. Children’s privacy</h2>
