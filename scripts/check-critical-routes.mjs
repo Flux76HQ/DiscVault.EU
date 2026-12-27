@@ -184,7 +184,7 @@ for (const [name, phrase] of Object.entries({
 const privacyClaims = {
   'privacy.html': [
     'DiscVault for iOS, iPadOS, and Android',
-    'the apps are standalone and do not upload or sync your collection, watchlist, or watch history',
+    'we do not receive your collection, watchlist, or watch history',
     'stores it only on your device in secure platform storage',
     'sends lookup requests directly to TMDB over HTTPS',
     'Your TMDB API key or any direct TMDB request.',
@@ -202,7 +202,7 @@ const privacyClaims = {
   ],
   'privacy-nl.html': [
     'DiscVault voor iOS, iPadOS en Android',
-    'de apps zijn standalone en uploaden of synchroniseren je collectie, watchlist of kijkgeschiedenis niet',
+    'wij ontvangen je collectie, watchlist of kijkgeschiedenis niet',
     'bewaart de app die alleen op je toestel in beveiligde platformopslag',
     'verstuurt de app lookup-verzoeken rechtstreeks via HTTPS naar TMDB',
     'Je TMDB API-key of enig rechtstreeks TMDB-verzoek.',
