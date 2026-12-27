@@ -4,9 +4,9 @@
         </p>
 
         <p class="legal-meta">
-          <strong>Last updated:</strong> 22 December 2026 &nbsp;·&nbsp;
+          <strong>Last updated:</strong> 27 December 2026 &nbsp;·&nbsp;
           <strong>Applies to:</strong> DiscVault for iOS, iPadOS, and Android, and
-          the anonymous installation count of the iOS and iPadOS app and of DiscVault
+          the anonymous installation count of the apps and of DiscVault
           servers you host yourself (Section 5)
         </p>
 
@@ -22,9 +22,9 @@
             and Flux76 do not receive or store your identity, collection, watchlist,
             watch history, TMDB key, or TMDB lookup history. On Android, MovieVault
             requests carry a pseudonymous installation token (Section 4). Once a day, without any
-            identifier, the iOS and iPadOS app and a DiscVault server you host yourself
+            identifier, the apps and a DiscVault server you host yourself
             tell us that they are in use; on a server its owner can turn that off
-            (Section 5). The iPhone and iPad app also reports Pro purchases to RevenueCat (Section 6).
+            (Section 5). The apps also report Pro purchases to RevenueCat (Section 6).
           </p>
         </div>
 
@@ -57,7 +57,7 @@
         <ul>
           <li><strong>Your library</strong> — the titles, box sets, disc formats, watchlist, and watch history you add.</li>
           <li><strong>App preferences</strong> — display and filtering settings you choose.</li>
-          <li><strong>Installation-count date (iOS and iPadOS)</strong> — the date of the app’s last accepted report under Section 5, so it can work out how many days have passed since. The date itself is not sent, is not synced between your devices, and is not included in DiscVault backups.</li>
+          <li><strong>Installation-count date</strong> — the date of the app’s last accepted report under Section 5, so it can work out how many days have passed since. The date itself is not sent, is not synced between your devices, and is not included in DiscVault backups.</li>
           <li>
             <strong>Credentials in secure platform storage</strong> — such as the iOS
             Keychain or Android Keystore. For MovieVault, this includes a device-only
@@ -173,11 +173,11 @@
           key.
         </p>
 
-        <h2>5. Anonymous installation count (iOS and iPadOS app, and DiscVault servers you host yourself)</h2>
+        <h2>5. Anonymous installation count (apps, and DiscVault servers you host yourself)</h2>
         <p>
-          This section applies to the <strong>DiscVault app for iOS and iPadOS</strong>
+          This section applies to the <strong>DiscVault apps for iOS, iPadOS and Android</strong>
           and to <strong>DiscVault servers you host yourself</strong> (DiscVault 26.11.2
-          and later). It does not apply to the Android app. A server keeps your
+          and later). A server keeps your
           collection on a machine you run; we do not receive it.
         </p>
         <p>
@@ -185,14 +185,14 @@
           when you open it, a server while it runs. It does so with one request to
           <code>https://api.discvault.eu</code> over HTTPS. The count has one purpose:
           to estimate how much DiscVault is used, so that the MovieVault backend can be
-          scaled to match. An iPhone and an iPad are counted as two installations.
+          scaled to match. Each phone or tablet counts as its own installation.
         </p>
         <p><strong>What is sent:</strong></p>
         <ul>
           <li>The <strong>DiscVault version</strong> the installation runs.</li>
           <li>The <strong>number of days since that installation’s previous report</strong>. This is what lets us count installations without recognising any of them.</li>
           <li>For the app only: whether it is <strong>linked to a DiscVault server</strong> of your own (“coupled”) or not (“standalone”).</li>
-          <li>Two fixed values: the format of the report (“presence-1”) and the kind of installation (“ios” or “server”).</li>
+          <li>Two fixed values: the format of the report (“presence-1”) and the kind of installation (“ios”, “android” or “server”).</li>
         </ul>
         <p><strong>What is <em>not</em> sent:</strong></p>
         <ul>
@@ -225,26 +225,26 @@
           With the count off, the server makes no request to this endpoint at all.
         </p>
         <p>
-          <strong>In the iOS and iPadOS app the count has no setting.</strong> The app
-          always sends the report when you open it, at most once a day. Debug and
-          simulator builds used for development send nothing. The report contains
+          <strong>In the apps the count has no setting.</strong> The app
+          always sends the report when you open it, at most once a day. Builds used for development send nothing. The report contains
           nothing that identifies you or your device.
         </p>
 
-        <h2>6. Pro purchases (RevenueCat, iOS and iPadOS)</h2>
+        <h2>6. Pro purchases (RevenueCat)</h2>
         <p>
-          DiscVault Pro is bought through Apple, and Apple decides whether you own it. To see
-          sales and refunds, the iPhone and iPad app (version 27.2.0 and later) also reports
-          purchases to <strong>RevenueCat, Inc.</strong> in the United States, which processes
-          this data on our behalf under a data processing agreement. Apple also sends RevenueCat
-          a notification about a purchase or refund, including purchases made in an earlier
-          version of the app.
+          DiscVault Pro is bought through Apple on iPhone and iPad and through Google Play on
+          Android, and that store decides whether you own it. To see sales and refunds, the
+          iPhone and iPad app (version 27.2.0 and later) and the Android app (version 26.11.89
+          and later) also report purchases to <strong>RevenueCat, Inc.</strong> in the United States, which processes
+          this data on our behalf under a data processing agreement. Apple and Google also send
+          RevenueCat a notification about a purchase or refund. A purchase made in an earlier
+          version of the app can be reported too.
         </p>
         <p><strong>What RevenueCat receives:</strong></p>
         <ul>
-          <li>A <strong>random identifier</strong> that RevenueCat’s software creates for the installation. It is not your Apple ID and we do not add a name, email address or any other attribute to it.</li>
-          <li>For a purchase or refund: the product, price, currency, country of the store, dates and Apple’s transaction identifiers.</li>
-          <li>Technical details sent when the app contacts RevenueCat, which it does when it starts, also if you never buy anything: app version, platform and system version, language or region setting, and your IP address.</li>
+          <li>A <strong>random identifier</strong> that RevenueCat’s software creates for the installation. It is not your Apple ID or Google account, and we do not add a name, email address or any other attribute to it.</li>
+          <li>For a purchase or refund: the product, price, currency, country of the store, dates and the store’s transaction identifiers (on Android including the Google Play purchase token).</li>
+          <li>Technical details sent when the app contacts RevenueCat, which it does when it starts, also if you never buy anything: app version, platform and system version, language or region setting, and your IP address. The Android app also sends the make and model of your device.</li>
         </ul>
         <p>
           Your collection, watchlist and watch history are never sent. RevenueCat is not used
