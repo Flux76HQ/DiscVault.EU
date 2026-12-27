@@ -14,14 +14,16 @@
           <p>
             <strong>Kort gezegd:</strong> DiscVault voor iOS, iPadOS en Android
             gebruikt geen advertenties en geen tracking van derden,
-            en vereist geen DiscVault-account. Je collectie blijft op je toestel: de apps zijn
-            standalone en uploaden of synchroniseren je collectie, watchlist of
-            kijkgeschiedenis niet. Alle appversies kunnen door jou gestarte, beperkte
+            en vereist geen DiscVault-account. Je collectie staat op je toestel en jij bepaalt of ze ergens anders heen
+            gaat: naar een eigen DiscVault-server, of naar je iCloud van Apple of je
+            back-up bij Google. Niets daarvan komt bij ons terecht (paragraaf 3). Alle appversies kunnen door jou gestarte, beperkte
             metadata-lookups via MovieVault uitvoeren. Je kunt daarnaast je eigen TMDB
             API-key toevoegen; die key blijft op je toestel en de app verstuurt
             TMDB-verzoeken rechtstreeks naar TMDB. DiscVault en Flux76 ontvangen of
             bewaren je identiteit, collectie, watchlist, kijkgeschiedenis, TMDB-key of
-            TMDB-zoekhistorie niet. Op Android dragen MovieVault-verzoeken een
+            TMDB-zoekhistorie niet. Een foto verlaat je toestel alleen als je ervoor
+            kiest hem te versturen (paragraaf 7), en je kunt ervoor kiezen om correcties
+            en scans van hoezen bij te dragen aan MovieVault (paragraaf 4). Op Android dragen MovieVault-verzoeken een
             pseudoniem installatietoken (paragraaf 4). De apps en een DiscVault-server
             die je zelf host, melden ons één keer per dag, zonder enige identificatie,
             dat ze in gebruik zijn; op een server kan de eigenaar dat uitzetten
@@ -48,7 +50,7 @@
           <li><strong>Lokaal eerst.</strong> De kern van de app werkt volledig offline en bewaart je collectie op je toestel.</li>
           <li><strong>Geen account nodig.</strong> Je kunt de app gebruiken zonder je aan te melden of ons persoonsgegevens te geven.</li>
           <li><strong>Geen tracking.</strong> Geen advertenties, geen profilering, geen databrokers. De enige SDK van een derde partij die iets meldt is RevenueCat, voor aankopen (paragraaf 6).</li>
-          <li><strong>Standalone.</strong> De app uploadt of synchroniseert je collectie, watchlist of kijkgeschiedenis niet.</li>
+          <li><strong>Werkt op zichzelf.</strong> Je hebt geen server nodig. Synchroniseren en bijdragen kies je zelf, en wij ontvangen je collectie, watchlist of kijkgeschiedenis niet.</li>
           <li><strong>Dataminimalisatie.</strong> MovieVault ontvangt alleen wat nodig is om te bepalen “welke schijf is dit?”. Als je TMDB configureert, neemt de app rechtstreeks contact op met TMDB en loopt dat verzoek niet via ons.</li>
         </ul>
 
@@ -78,6 +80,14 @@
           platformprovider, niet door ons.
         </p>
 
+        <h3>Synchronisatie en back-up</h3>
+        <ul>
+          <li><strong>Je eigen DiscVault-server.</strong> Koppel je de app aan een server (onderdeel van DiscVault Pro), dan synchroniseert de app je collectie met die server: titels, watchlist, kijkgeschiedenis, uitleningen, tags en de foto’s die je toevoegde. Wie die server beheert, is verantwoordelijk voor de gegevens erop. Wij ontvangen ze niet.</li>
+          <li><strong>iCloud (iPhone en iPad).</strong> Staat iCloud aan voor DiscVault, dan synchroniseren je collectie, inclusief je eigen foto’s, en enkele instellingen tussen je toestellen via je privé-opslag in iCloud, beheerd door Apple. Wij kunnen daar niet bij.</li>
+          <li><strong>Back-up van Android.</strong> Staat back-up aan in je Google-account, of stap je over op een nieuwe telefoon, dan kopieert Android de database met je collectie naar de back-up van Google of naar de nieuwe telefoon. Je TMDB-key en de aanmelding bij je server gaan niet mee. Wij kunnen daar niet bij.</li>
+          <li><strong>Back-upbestanden.</strong> Een back-up die je in de app maakt, staat waar jij hem bewaart.</li>
+        </ul>
+
         <h2>4. Metadatadiensten (MovieVault en optioneel TMDB)</h2>
         <h3>MovieVault-lookups</h3>
         <p>
@@ -87,8 +97,9 @@
           <code>https://api.discvault.eu</code>. Eerdere appversies bereiken
           dezelfde dienst op het vorige adres,
           <code>https://movies2.vaultstack.eu</code>. Dit is de enige door ons beheerde
-          online dienst waarmee de app contact opneemt. Hij wordt gebruikt als je een
-          barcode scant of als je bij het handmatig toevoegen op naam zoekt.
+          online dienst waarmee de app contact opneemt. Hij wordt gebruikt om de
+          schijvencatalogus in de app bij te werken, als je een barcode scant, als je
+          op naam zoekt en voor de optionele bijdragen hieronder.
         </p>
         <p><strong>Wat naar MovieVault wordt gestuurd:</strong></p>
         <ul>
@@ -170,6 +181,28 @@
           vermeld als een toestel- of andere identificatie die wordt verzameld voor de
           werking van de app en voor beveiliging, niet gekoppeld aan je identiteit en
           niet gebruikt voor tracking.
+        </p>
+
+        <h3>Optionele bijdragen aan MovieVault</h3>
+        <p>
+          Je kunt helpen de catalogus van MovieVault te verbeteren. Er wordt niets
+          bijgedragen tot je daar in de app akkoord op geeft, en je kunt het in de
+          instellingen weer uitzetten. Alleen wat je zelf kiest te delen wordt verstuurd:
+          gegevens van een uitgave, correcties, wijzigingen die je in cast en crew maakte
+          en een foto of scan van je eigen hoes. Je collectie, kijkgeschiedenis, notities,
+          locaties en aankoopgegevens gaan niet mee. Een moderator beoordeelt elke
+          bijdrage.
+        </p>
+        <p>
+          Zonder gekoppelde server stuurt de app de bijdrage zelf naar MovieVault, met een
+          sleutel die de app daarvoor aanmaakt, samen met de appversie en het platform en,
+          op iPhone en iPad, eventueel een bewijs van Apple dat de app echt is. Er hangt
+          geen account, naam of e-mailadres aan. Met een gekoppelde server loopt de
+          bijdrage via je server. Een foto of scan van een hoes wordt na goedkeuring
+          gepubliceerd als publiek domein (CC0); dat kan niet ongedaan worden gemaakt.
+          MovieVault bewaart de bijdrage en de beoordelingsgeschiedenis; je ruwe IP-adres
+          bewaren we daar niet bij. Grondslag onder de AVG: je
+          <strong>toestemming</strong> (art. 6, lid 1, sub a).
         </p>
 
         <h3>Optionele rechtstreekse TMDB-lookups</h3>
@@ -278,15 +311,28 @@
           <a href="https://www.revenuecat.com/privacy">privacyverklaring van RevenueCat</a>.
         </p>
 
-        <h2>7. Camera</h2>
+        <h2>7. Camera en foto’s</h2>
         <p>
-          De app vraagt alleen cameratoegang zodat je bij het toevoegen van een titel
-          de barcode van een schijf kunt scannen. Het scannen gebeurt op je toestel
-          met de on-device barcodescanner van het platform. Camerabeelden worden op
-          het toestel verwerkt en worden niet door de app opgeslagen of verzonden;
-          alleen het gedecodeerde barcodenummer wordt naar MovieVault verstuurd voor
-          de lookup die je aanvraagt (zie paragraaf 4). Je kunt cameratoegang weigeren
-          en titels in plaats daarvan handmatig toevoegen.
+          De app gebruikt de camera om de barcode van een schijf te scannen en, als je dat
+          wilt, om je hoezen, ruggen, inlegvellen en schijven te fotograferen. Je kunt ook
+          een foto van je toestel kiezen. Barcodes worden op je toestel gelezen; alleen het
+          nummer gaat naar MovieVault (paragraaf 4). Je kunt cameratoegang weigeren en
+          titels handmatig toevoegen.
+        </p>
+        <p>
+          Foto’s die je bij een titel zet, horen bij je collectie en gaan mee naar je eigen
+          server of iCloud (paragraaf 3). Ze worden niet naar ons gestuurd, tenzij je ervoor
+          kiest een hoes bij te dragen (paragraaf 4).
+        </p>
+        <p>
+          <strong>Een hoesfoto laten herkennen.</strong> Gebruik je deze functie, dan zegt de
+          app vooraf waar de foto naartoe gaat en wordt hij pas verstuurd als je daarvoor
+          kiest, zonder locatie of andere metadata: naar je eigen DiscVault-server, die hem
+          doorstuurt aan de daar ingestelde AI-aanbieder, of rechtstreeks naar de
+          AI-aanbieder van wie je een API-key hebt ingevuld (OpenAI, Anthropic, OpenRouter of
+          Google Gemini). Daarvoor gelden de voorwaarden en het privacybeleid van die
+          aanbieder. Op geschikte iPhones en iPads kan de foto ook op het toestel worden
+          gelezen, zodat hij het niet verlaat. Wij ontvangen de foto niet.
         </p>
 
         <h2>8. Wat we niet doen</h2>
@@ -295,7 +341,7 @@
           <li>We tonen geen advertenties en gebruiken geen advertentie-identificaties.</li>
           <li>We gebruiken geen tracking- of profilerings-SDK's van derden.</li>
           <li>We verkopen of delen je gegevens niet met databrokers.</li>
-          <li>We benaderen je locatie, contacten, foto's of microfoon niet.</li>
+          <li>We benaderen je locatie, contacten of microfoon niet. De camera en je foto’s worden alleen gebruikt zoals in paragraaf 7 beschreven.</li>
         </ul>
 
         <h2>9. Bewaartermijn</h2>
@@ -311,7 +357,7 @@
           (paragraaf 4) bewaart MovieVault het daar beschreven gegeven per installatie,
           met verzoekaantallen per dag gedurende 14 dagen, en verwijdert het een
           installatie die 90 dagen geen token vernieuwt. De dagtotalen van de anonieme
-          installatietelling (paragraaf 5) bewaren we maximaal 760 dagen. TMDB bepaalt
+          installatietelling (paragraaf 5) bewaren we maximaal 760 dagen. Bijdragen die je naar MovieVault stuurt, bewaren we met hun beoordelingsgeschiedenis; afgewezen afbeeldingen worden na een beperkte bewaartermijn verwijderd. TMDB bepaalt
           zijn eigen bewaartermijnen volgens zijn privacyverklaring.
         </p>
 
@@ -322,8 +368,7 @@
           EU-infrastructuur. Hetzelfde geldt voor de dagelijkse melding van de
           installatietelling, van de app en van een self-hosted server (paragraaf 5). Als je TMDB configureert, verstuurt de app dat verzoek
           rechtstreeks naar TMDB, dat gegevens kan verwerken op de locaties die in
-          zijn privacyverklaring worden beschreven. DiscVault en Flux76 leiden het rechtstreekse TMDB-verzoek niet door en kopieren het niet. De
-          aankoopgegevens uit paragraaf 6 verwerkt RevenueCat in de Verenigde Staten.
+          zijn privacyverklaring worden beschreven. DiscVault en Flux76 leiden het rechtstreekse TMDB-verzoek niet door en kopieren het niet. Een hoesfoto die je laat herkennen, wordt verwerkt door de AI-aanbieder die je gebruikt, mogelijk buiten de EU. De aankoopgegevens uit paragraaf 6 verwerkt RevenueCat in de Verenigde Staten.
         </p>
 
         <h2>11. Privacy van kinderen</h2>
@@ -339,7 +384,7 @@
           of deïnstalleer de app om alles lokaal te wissen. Waar de AVG van toepassing
           is, heb je recht op inzage, rectificatie, wissing, beperking, bezwaar en
           overdraagbaarheid van eventuele gegevens die wij verwerken. Om deze rechten
-          uit te oefenen, of om je MovieVault-toestelkoppeling te resetten, neem je
+          uit te oefenen, iets te vragen over bijdragen die je stuurde of je MovieVault-toestelkoppeling te resetten, neem je
           contact op via <a href="mailto:privacy@discvault.eu">privacy@discvault.eu</a>.
           De anonieme installatietelling (paragraaf 5) bevat niets dat naar één toestel,
           server of persoon te herleiden is. Op een server maak je bezwaar door de
