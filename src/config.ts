@@ -11,3 +11,7 @@ export const GOOGLE_PLAY_URL =
 export const SUPPORT_URL = 'https://buymeacoffee.com/flux76';
 export const FLUX76_URL = 'https://flux76.com';
 export const LEGACY_PATH = '/legacy/';
+
+// Runlight, the visitor count on our own server. The privacy policy (section
+// 14) names it, and check-experience.mjs allows no other external host.
+export const ANALYTICS_URL = 'https://stats.flux76.com/s.js';

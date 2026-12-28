@@ -2,7 +2,7 @@
  * Experience checks for the marketing routes. Runs against a built dist/
  * through the static preview and asserts, per route:
  *  - nothing inside <main> is hidden at rest without JavaScript;
- *  - no request leaves the preview host;
+ *  - no request leaves the preview host, except the visitor count script;
  *  - no video is requested before the first scroll;
  *  - a loop plays only while it is on screen, can be paused, and is neither
  *    fetched nor started under reduced motion or Save-Data;
@@ -47,6 +47,7 @@ const overflowViewports = [
   [1440, 900],
 ];
 const layoutShiftLimit = 0.05;
+const analyticsUrl = 'https://stats.flux76.com/s.js';
 const executablePath = process.env.DV_CHROMIUM_PATH || undefined;
 
 const server = spawn(
@@ -135,6 +136,8 @@ function track(page, route) {
   page.on('request', (request) => {
     const url = new URL(request.url());
     if (url.protocol === 'data:' || url.protocol === 'blob:') return;
+    // The visitor count is the one external host the site may contact.
+    if (url.href === analyticsUrl) return;
     if (url.host !== `${host}:${port}`) {
       fail(`${route}: request to external host ${url.host}`);
     }
