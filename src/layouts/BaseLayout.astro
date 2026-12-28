@@ -6,7 +6,7 @@ import '../styles/base.css';
 import { localeCodes, localePath, ogLocale } from '../content/locales';
 import type { MarketingContent } from '../content/types';
 import tokens from '../design/tokens.json';
-import { APP_STORE_URL, DOCS_URL, SITE_URL } from '../config';
+import { ANALYTICS_URL, APP_STORE_URL, DOCS_URL, SITE_URL } from '../config';
 import { faqIds } from '../content/structure';
 
 interface Props {
@@ -169,6 +169,8 @@ const structuredData = {
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={socialImage.url} />
+    {/* Visitor count on our own server (App-Guidance ADR-0026). */}
+    <script is:inline defer src={ANALYTICS_URL}></script>
     {
       productSchema && (
         <script

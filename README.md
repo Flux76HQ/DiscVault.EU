@@ -149,8 +149,9 @@ curl --fail http://localhost:4321/legacy/
 - `dist/` — disposable deployment artifact. Never edit it directly.
 - `docs/` — internal App Store reference material; it is not published.
 
-This is a static site. It has no database, writable runtime storage, analytics
-or user data.
+This is a static site. It has no database, writable runtime storage or user data.
+It counts its visitors with Runlight on our own server, `stats.flux76.com`
+(App-Guidance ADR-0026); privacy policy section 14 says what is kept.
 
 ## Content and brand updates
 

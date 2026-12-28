@@ -199,6 +199,9 @@ const privacyClaims = {
     // 2026-11-10 and 2026-11-15): the policy is where a user learns of it, so it
     // must say there is no setting.
     'In the apps the count has no setting.',
+    // The visitor count on the websites (App-Guidance ADR-0026).
+    'Runlight sets no cookies',
+    'We keep this for one year',
   ],
   'privacy-nl.html': [
     'DiscVault voor iOS, iPadOS en Android',
@@ -211,6 +214,8 @@ const privacyClaims = {
     'alleen dagtotalen',
     'DISCVAULT_INSTALLATION_COUNT=off',
     'In de apps heeft de telling geen instelling.',
+    'Runlight plaatst geen cookies',
+    'We bewaren dit één jaar',
   ],
 };
 for (const [name, claims] of Object.entries(privacyClaims)) {
